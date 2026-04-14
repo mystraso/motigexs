@@ -1,0 +1,33 @@
+# dependencies (Kutubxonalar - bularni GitHub-ga yuklash shart emas, npm install qayta tiklaydi)
+/node_modules
+/.pnp
+.pnp.js
+
+# testing (Test natijalari)
+/coverage
+
+# production (Tayyor sayt fayllari)
+/build
+
+# misc (Operatsion tizim va vaqtinchalik fayllar)
+.DS_Store
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Firebase (Firebase-ning vaqtinchalik sozlamalari)
+.firebase/
+firestore.indexes.json
+firestore.rules
+storage.rules
+
+# IDE (Dasturlash muhiti fayllari)
+.vscode/
+.idea/
+*.swp
+*.swo
